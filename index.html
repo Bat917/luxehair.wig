@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeHair | Premium Human Hair Wigs</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --cream: #F9F5F0;
+            --white: #FFFCF8;
+            --gold: #C9A96E;
+            --gold-l: #E8D5B0;
+            --deep: #1A1208;
+            --mid: #3D2E14;
+            --text: #2C2215;
+            --muted: #8A7A65;
+            --accent: #D4875A;
+            --teal: #2A7A7A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--white);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* ANNOUNCE */
+        .announce {
+            background: var(--deep);
+            color: var(--gold-l);
+            text-align: center;
+            padding: 9px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .announce b {
+            color: var(--gold);
+            margin: 0 8px;
+        }
+
+        /* HEADER */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid #EDE4D8;
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            padding: 0 16px;
+        }
+
+        .hd {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hbtn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding: 4px;
+        }
+
+        .hbtn span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background: var(--deep);
+            border-radius: 2px;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--deep);
+            text-decoration: none;
+        }
+
+        .logo em {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .hright {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .ibtn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--mid);
+            font-size: 19px;
+        }
+
+        .ibtn:hover {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="announce">Repurchased By 100,000+ Customers <b>|</b> Free Shipping $89+ <b>|</b> 30-Day Returns</div>
+
+    <header>
+        <div class="hd">
+            <button class="hbtn" onclick="openMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="#" class="logo">Luxe<em>Hair</em></a>
+            
+            <div class="hright">
+                <button class="ibtn">🔍</button>
+                <button class="ibtn">👤</button>
+                <button class="ibtn" style="position:relative">
+                    🛒
+                    <span style="position:absolute; top:-5px; right:-7px; background:var(--accent); color:white; font-size:9px; font-weight:700; width:14px; height:14px; border-radius:50%; display:flex; align-items:center; justify-content:center;">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    </body>
+</html>
